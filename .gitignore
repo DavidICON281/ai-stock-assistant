@@ -1,0 +1,14 @@
+# Secret keys: never upload
+.env
+
+# Python cache files
+__pycache__/
+.ipynb_checkpoints/
+
+# Big training data: keep only the demo shop
+data/*
+!data/demo_shop_2017.csv
+
+# Models: keep only the final demo model
+models/*
+!models/demo_favorita_store1.joblib
